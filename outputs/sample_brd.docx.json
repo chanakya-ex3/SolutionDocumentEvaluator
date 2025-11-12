@@ -1,0 +1,121 @@
+[
+  {
+    "section": "Introduction",
+    "present": true,
+    "keyword_score": 0.25,
+    "context_score": 0.6,
+    "final_score": 0.66,
+    "satisfied_points": [
+      "Explains the regulatory context or business problem"
+    ],
+    "missing_points": [
+      "Describes HyperVerge's role and the proposed solution overview"
+    ],
+    "summary_reason": "The section clearly explains the regulatory context and the KYC compliance problem faced by Hero FinCorp. However, it completely misses any mention of HyperVerge's role or the proposed solution to address this problem."
+  },
+  {
+    "section": "User Persona",
+    "present": true,
+    "keyword_score": 0.33,
+    "context_score": 0,
+    "final_score": 0.5,
+    "satisfied_points": [],
+    "missing_points": [],
+    "summary_reason": "Section missing or incomplete."
+  },
+  {
+    "section": "Objectives",
+    "present": true,
+    "keyword_score": 0.0,
+    "context_score": 0,
+    "final_score": 0.4,
+    "satisfied_points": [],
+    "missing_points": [],
+    "summary_reason": "Section missing or incomplete."
+  },
+  {
+    "section": "Key Objectives",
+    "present": true,
+    "keyword_score": 0.0,
+    "context_score": 0.25,
+    "final_score": 0.48,
+    "satisfied_points": [],
+    "missing_points": [
+      "Mentions baseline and target KPIs",
+      "Defines BI metrics relevant to the project"
+    ],
+    "summary_reason": "The section only defines a 'High Intent User', which may be related to a metric, but does not explicitly state any baseline or target KPIs, nor does it formally define BI metrics relevant to the overall project objectives. It needs more context and specific metrics."
+  },
+  {
+    "section": "Project Stake Holders",
+    "present": true,
+    "keyword_score": 0.0,
+    "context_score": 0,
+    "final_score": 0.4,
+    "satisfied_points": [],
+    "missing_points": [],
+    "summary_reason": "Section missing or incomplete."
+  },
+  {
+    "section": "Business Requirements",
+    "present": true,
+    "keyword_score": 0.0,
+    "context_score": 0.0,
+    "final_score": 0.4,
+    "satisfied_points": [],
+    "missing_points": [
+      "Describes the current as-is process",
+      "Explains the transformed process post-HV integration"
+    ],
+    "summary_reason": "The document section is completely empty and does not address any of the evaluation criteria. It fails to describe either the current process or the future state after integration."
+  },
+  {
+    "section": "Journey / KYC Journey",
+    "present": true,
+    "keyword_score": 0.25,
+    "context_score": 0.1,
+    "final_score": 0.51,
+    "satisfied_points": [
+      "Includes architecture diagram or description"
+    ],
+    "missing_points": [
+      "Explains SDKs, APIs, and invocation process",
+      "Describes data handling, storage, permissions, and dropoff handling",
+      "Details technical specifications and output fields",
+      "Mentions test coverage for integration and workflow test cases"
+    ],
+    "summary_reason": "The section only mentions the existence of a system architecture diagram. No details on SDKs, APIs, data handling, technical specifications, or testing are provided."
+  },
+  {
+    "section": "Scope",
+    "present": true,
+    "keyword_score": 0.5,
+    "context_score": 0.2,
+    "final_score": 0.61,
+    "satisfied_points": [],
+    "missing_points": [
+      "Clearly defines in-scope and out-of-scope items"
+    ],
+    "summary_reason": "The 'In-Scope' section is present, but it's empty and lacks any actual definition of what is included in the scope. The out-of-scope items are completely missing. This makes the section highly incomplete and unclear."
+  },
+  {
+    "section": "Project Implementation Timeline",
+    "present": false,
+    "keyword_score": 0,
+    "context_score": 0,
+    "final_score": 0.0,
+    "satisfied_points": [],
+    "missing_points": [],
+    "summary_reason": "Section missing or incomplete."
+  },
+  {
+    "section": "Test Case",
+    "present": false,
+    "keyword_score": 0,
+    "context_score": 0,
+    "final_score": 0.0,
+    "satisfied_points": [],
+    "missing_points": [],
+    "summary_reason": "Section missing or incomplete."
+  }
+]

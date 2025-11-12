@@ -1,0 +1,103 @@
+{
+  "sections": [
+    {
+      "name": "Introduction",
+      "keywords": ["regulatory", "business need", "hyperverge", "solution overview"],
+      "context_checks": [
+        "Explains the regulatory context or business problem",
+        "Describes HyperVerge's role and the proposed solution overview"
+      ],
+      "weight": 0.1
+    },
+    {
+      "name": "User Persona",
+      "keywords": ["ecosystem", "client platform", "partner platform", "journey trigger", "challenges", "solution fit"],
+      "context_checks": [
+        "Describes ecosystem and user personas involved",
+        "Mentions client and partner platforms",
+        "Explains where the journey is triggered",
+        "Highlights key challenges and how HyperVerge fits in"
+      ],
+      "weight": 0.1
+    },
+    {
+      "name": "Objectives",
+      "keywords": ["UI/UX", "conversion rate", "efficiency", "accuracy"],
+      "context_checks": [
+        "Lists measurable and qualitative objectives like UI/UX and conversion goals"
+      ],
+      "weight": 0.05
+    },
+    {
+      "name": "Key Objectives",
+      "keywords": ["BI metric", "existing numbers", "target number"],
+      "context_checks": [
+        "Mentions baseline and target KPIs",
+        "Defines BI metrics relevant to the project"
+      ],
+      "weight": 0.05
+    },
+    {
+      "name": "Project Stake Holders",
+      "keywords": ["stakeholders", "roles", "responsibilities"],
+      "context_checks": [
+        "Lists all key stakeholders and their respective roles or functions"
+      ],
+      "weight": 0.05
+    },
+    {
+      "name": "Business Requirements",
+      "keywords": ["current process", "transformed process", "integration"],
+      "context_checks": [
+        "Describes the current as-is process",
+        "Explains the transformed process post-HV integration"
+      ],
+      "weight": 0.1
+    },
+    {
+      "name": "Journey / KYC Journey",
+      "keywords": ["system architecture", "workflow", "sdk", "api", "encryption", "transactionid", "manual review", "case management"],
+      "context_checks": [
+        "Includes architecture diagram or description",
+        "Explains SDKs, APIs, and invocation process",
+        "Describes data handling, storage, permissions, and dropoff handling",
+        "Details technical specifications and output fields",
+        "Mentions test coverage for integration and workflow test cases"
+      ],
+      "weight": 0.15
+    },
+    {
+      "name": "Scope",
+      "keywords": ["in-scope", "out of scope"],
+      "context_checks": [
+        "Clearly defines in-scope and out-of-scope items"
+      ],
+      "weight": 0.05
+    },
+    {
+      "name": "Project Implementation Timeline",
+      "keywords": [
+        "UAT", "appId", "appKey", "integration", "testing", "integration testing call",
+        "production credentials", "go-live"
+      ],
+      "context_checks": [
+        "Includes detailed timeline from UAT setup to go-live",
+        "Describes integration, testing, review call, and credential sharing steps"
+      ],
+      "weight": 0.2
+    },
+    {
+      "name": "Test Case",
+      "keywords": ["integration test", "workflow test", "coverage"],
+      "context_checks": [
+        "Mentions coverage for both integration-specific and workflow-specific test cases"
+      ],
+      "weight": 0.15
+    }
+  ],
+  "scoring": {
+    "completeness_weight": 0.3,
+    "relevance_weight": 0.5,
+    "clarity_weight": 0.2
+  }
+}
