@@ -39,20 +39,11 @@
     },
     {
       "name": "Project Stake Holders",
-      "keywords": ["stakeholders", "roles", "responsibilities"],
+      "keywords": ["stakeholders", "role"],
       "context_checks": [
-        "Lists all key stakeholders and their respective roles or functions"
+        "Lists all stakeholders and their role name in this project"
       ],
       "weight": 0.05
-    },
-    {
-      "name": "Business Requirements",
-      "keywords": ["current process", "transformed process", "integration"],
-      "context_checks": [
-        "Describes the current as-is process",
-        "Explains the transformed process post-HV integration"
-      ],
-      "weight": 0.1
     },
     {
       "name": "Journey / KYC Journey",

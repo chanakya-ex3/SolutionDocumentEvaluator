@@ -1,10 +1,8 @@
 import subprocess
 import openai
 import google.generativeai as genai
-import re
 import json
 import logging
-import ast
 
 # ---------------------------
 #  Ollama (local inference)
@@ -21,17 +19,21 @@ def evaluate_with_ollama(prompt, model="phi"):
         return result.stdout.decode("utf-8").strip()
     except subprocess.CalledProcessError as e:
         return f"[Ollama Error] {e.stderr.decode('utf-8')}"
+    except Exception as e:
+        return f"[Ollama Error] {str(e)}"
 
 # ---------------------------
 #  OpenAI API
 # ---------------------------
-def evaluate_with_openai(prompt, model="gpt-4o-mini"):
+def evaluate_with_openai(prompt, model="gpt-4o-mini", api_key=None):
     """Use OpenAI API."""
     try:
+        if api_key:
+            openai.api_key = api_key
         response = openai.chat.completions.create(
             model=model,
             messages=[{"role": "user", "content": prompt}],
-            max_tokens=150,
+            max_tokens=1500,
             temperature=0.2
         )
         return response.choices[0].message.content.strip()
@@ -41,7 +43,7 @@ def evaluate_with_openai(prompt, model="gpt-4o-mini"):
 # ---------------------------
 #  Google Gemini API
 # ---------------------------
-def evaluate_with_gemini(prompt, model, api_key=None):
+def evaluate_with_gemini(prompt, model="gemini-1.5-pro", api_key=None):
     """Use Google Gemini API."""
     try:
         if api_key:
@@ -53,7 +55,7 @@ def evaluate_with_gemini(prompt, model, api_key=None):
         # Some Gemini responses are in structured parts
         if hasattr(response, "text") and response.text:
             return response.text.strip()
-        elif response.candidates:
+        elif getattr(response, "candidates", None):
             return response.candidates[0].content.parts[0].text.strip()
         else:
             return "[Gemini Error] No response text found"
@@ -67,11 +69,13 @@ def evaluate(prompt, engine="ollama", **kwargs):
     """
     Unified entry point:
     engine = "ollama" | "openai" | "gemini"
+    kwargs may include: model, api_key
     """
+    engine = (engine or "ollama").lower()
     if engine == "ollama":
         return evaluate_with_ollama(prompt, kwargs.get("model", "phi"))
     elif engine == "openai":
-        return evaluate_with_openai(prompt, kwargs.get("model", "gpt-4o-mini"))
+        return evaluate_with_openai(prompt, kwargs.get("model", "gpt-4o-mini"), kwargs.get("api_key"))
     elif engine == "gemini":
         return evaluate_with_gemini(prompt, kwargs.get("model", "gemini-1.5-pro"), kwargs.get("api_key"))
     else:
@@ -125,8 +129,7 @@ def find_matching_section_name(brd_text, config_name, engine="gemini", model="ge
     Use an LLM to find the BRD section title that best matches a given config section name.
     Accepts optional precomputed headers list to avoid repeated extraction.
     """
-    from llm_utils import evaluate  # local import to avoid circular imports if used elsewhere
-
+    # no local import here (avoid circular import)
     headers = headers or extract_all_headers(brd_text)
     if not headers:
         logging.warning("⚠️ No headers found in BRD text. Using config name as fallback.")
@@ -135,21 +138,21 @@ def find_matching_section_name(brd_text, config_name, engine="gemini", model="ge
     logging.info(f"📋 Found {len(headers)} sections: {headers}")
 
     prompt = f"""
-You are an expert in analyzing Business Requirement Documents (BRDs).
-Given the following list of section titles from a BRD and one expected section title from the evaluator config,
-determine which section title (if any) corresponds to the same concept or meaning.
+            You are an expert in analyzing Business Requirement Documents (BRDs).
+            Given the following list of section titles from a BRD and one expected section title from the evaluator config,
+            determine which section title (if any) corresponds to the same concept or meaning.
 
-Expected Section: "{config_name}"
+            Expected Section: "{config_name}"
 
-Available BRD Sections:
-{json.dumps(headers, indent=2)}
+            Available BRD Sections:
+            {json.dumps(headers, indent=2)}
 
-Respond strictly in JSON format as:
-{{
-  "best_match": "<exact BRD section title that means the same as the expected section, or null if none>",
-  "reason": "<brief reason for your choice>"
-}}
-    """
+            Respond strictly in JSON format as:
+            {{
+            "best_match": "<exact BRD section title that means the same as the expected section, or null if none>",
+            "reason": "<brief reason for your choice>"
+            }}
+                """
 
     try:
         response = evaluate(prompt, engine=engine, model=model, api_key=api_key)

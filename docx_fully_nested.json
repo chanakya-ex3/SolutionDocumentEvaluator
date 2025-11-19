@@ -1,0 +1,684 @@
+{
+    "Metadata": {
+        "title": "Word Document",
+        "author": "",
+        "created": null,
+        "modified": "2025-11-19T07:12:32+00:00",
+        "subject": "",
+        "keywords": "",
+        "last_modified_by": "python-docx"
+    },
+    "Structure": [
+        {
+            "heading": null,
+            "level": 0,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Hyperverge One"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "New customer onboarding Journey"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Business Requirements Document"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Hero Fincorp Partnership w/ Flipkart <> Hyperverge"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Sign Off"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Hyperverge :"
+                },
+                {
+                    "type": "table",
+                    "rows": [
+                        [
+                            "Role",
+                            "Name ; Org ; Position",
+                            "Signature"
+                        ],
+                        [
+                            "Solution Architect",
+                            "Manav Aggarwal ;  Solutions Architect",
+                            ""
+                        ],
+                        [
+                            "Solution Lead",
+                            "Krishna Sai; Head of Solutions Engineering (India)",
+                            ""
+                        ],
+                        [
+                            "Sales Lead",
+                            "Shreenath Nair ; Head of Sales (India)",
+                            ""
+                        ],
+                        [
+                            "Product Owner",
+                            "Rohit Dega ; Product Owner",
+                            ""
+                        ]
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Hero Fincorp :"
+                },
+                {
+                    "type": "table",
+                    "rows": [
+                        [
+                            "Role",
+                            "Name ; Org ; Position",
+                            "Signature"
+                        ],
+                        [
+                            "Project Leader",
+                            "Vibhor Bhatnagar",
+                            ""
+                        ],
+                        [
+                            "Project Champion",
+                            "Biswadeep Sahoo",
+                            ""
+                        ],
+                        [
+                            "Mobile Tech Lead",
+                            "<Mobile Tech Lead’s Name>",
+                            ""
+                        ],
+                        [
+                            "Web Tech Lead",
+                            "<Web Tech lead’s Name>",
+                            ""
+                        ],
+                        [
+                            "Backend Tech Lead",
+                            "Prince Singh",
+                            ""
+                        ]
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Versions"
+                },
+                {
+                    "type": "table",
+                    "rows": [
+                        [
+                            "#",
+                            "Date",
+                            "Author",
+                            "Description"
+                        ],
+                        [
+                            "0.1",
+                            "8th May 2025",
+                            "Chanakya BHardwaj Mudunuru",
+                            "First version"
+                        ]
+                    ]
+                }
+            ],
+            "subsections": []
+        },
+        {
+            "heading": "Introduction",
+            "level": 1,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "As part of regulatory requirements under RBI and NBFC guidelines, it is essential for customers to be KYC compliant before availing any financial services or loan products on Hero FinCorp’s digital platforms. This requirement extends to both new customers and existing users whose KYC may not be valid or compliant due to data mismatches or outdated records."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "HyperVerge’s One Platform will be leveraged to facilitate digital KYC for customers onboarding through Hero Fincorp’s partner integrations, enabling seamless verification and onboarding experiences while ensuring full regulatory compliance across all integrated platforms."
+                }
+            ],
+            "subsections": []
+        },
+        {
+            "heading": "User Persona",
+            "level": 1,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Apart from Hero FinCorp’s own digital platforms, its ecosystem also includes partner platforms such as Flipkart, where customers can explore and purchase two-wheelers. When a customer opts to avail a Hero FinCorp loan on Flipkart, they are directed to complete the digital onboarding and KYC process through the HyperVerge SDK, which opens seamlessly within the partner application."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "The typical users are retail customers from Tier-2 and Tier-3 cities, many of whom are first-time digital loan applicants. These users expect a simple, mobile-friendly, and quick loan application flow but may face challenges due to limited digital familiarity, inconsistent connectivity, or device performance constraints. The HyperVerge-powered onboarding flow is designed to minimize friction, guide users step-by-step through KYC completion, and ensure a smooth, compliant loan experience within Flipkart’s ecosystem."
+                }
+            ],
+            "subsections": []
+        },
+        {
+            "heading": "Objectives",
+            "level": 1,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "The objective of this project is to integrate HyperVerge’s onboarding and KYC module within Flipkart’s two-wheeler loan journey for Hero FinCorp. This will enable users to complete KYC seamlessly within the Flipkart app, providing a smoother onboarding experience and ensuring regulatory compliance for loan disbursal."
+                }
+            ],
+            "subsections": []
+        },
+        {
+            "heading": "Key Objectives",
+            "level": 1,
+            "content": [
+                {
+                    "type": "table",
+                    "rows": [
+                        [
+                            "Business metric",
+                            "Existing number",
+                            "Target number"
+                        ],
+                        [
+                            "Conversion rate for high intent users",
+                            "N/A",
+                            "75%"
+                        ]
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Since Digilocker is the first high-friction step in the KYC flow, any user who completes Digilocker step is considered as a “High Intent User”."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "The completion rate for high intent users is calculated from the end of Digilocker step on HyperVerge’s SDK."
+                }
+            ],
+            "subsections": []
+        },
+        {
+            "heading": "Project stakeholders",
+            "level": 1,
+            "content": [],
+            "subsections": [
+                {
+                    "heading": "Client",
+                    "level": 2,
+                    "content": [
+                        {
+                            "type": "table",
+                            "rows": [
+                                [
+                                    "Name",
+                                    "Role in the project"
+                                ],
+                                [
+                                    "Biswadeep Sahoo",
+                                    "Project Champion"
+                                ],
+                                [
+                                    "<Name>",
+                                    "Technical owner (Mobile)"
+                                ],
+                                [
+                                    "<Name>",
+                                    "Technical owner (Web)"
+                                ],
+                                [
+                                    "Prince Singh",
+                                    "Technical owner (Backend)"
+                                ],
+                                [
+                                    "Vibhor Bhatnagar",
+                                    "Project Leader"
+                                ]
+                            ]
+                        }
+                    ],
+                    "subsections": []
+                },
+                {
+                    "heading": "HyperVerge",
+                    "level": 2,
+                    "content": [
+                        {
+                            "type": "table",
+                            "rows": [
+                                [
+                                    "Name",
+                                    "Designation",
+                                    "Role in the project"
+                                ],
+                                [
+                                    "<Sales Name>",
+                                    "Sales Leader",
+                                    "Account Executive"
+                                ],
+                                [
+                                    "Manav Aggarwal",
+                                    "Solutions Architect",
+                                    "Solutions Architect"
+                                ],
+                                [
+                                    "Chanakya Bhardwaj Mudunuru",
+                                    "Integration Engineer",
+                                    "Integration Engineer"
+                                ]
+                            ]
+                        }
+                    ],
+                    "subsections": []
+                }
+            ]
+        },
+        {
+            "heading": "Business Process",
+            "level": 1,
+            "content": [],
+            "subsections": [
+                {
+                    "heading": "Current process",
+                    "level": 2,
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "text": "The new onboarding journey will be fully powered by HV (HyperVerge), enabling seamless KYC completion for users applying for loans through Flipkart’s two-wheeler loan journey."
+                        }
+                    ],
+                    "subsections": []
+                },
+                {
+                    "heading": "Transformed Process (post Hyperverge integration)",
+                    "level": 2,
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "text": "The new investor onboarding journey will be primarily powered by HyperVerge."
+                        }
+                    ],
+                    "subsections": []
+                }
+            ]
+        },
+        {
+            "heading": "KYC Journey",
+            "level": 1,
+            "content": [],
+            "subsections": [
+                {
+                    "heading": "System Architecture and Workflow Diagram",
+                    "level": 3,
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "text": "System Architecture and Workflow Diagram Links are attached here contains the complete KYC flow for Flipkart Two-Wheeler Loan (TWL) journey."
+                        }
+                    ],
+                    "subsections": []
+                },
+                {
+                    "heading": "Proposed System Architecture Description",
+                    "level": 3,
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "text": "Journey Type"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "The onboarding journey is a link-based KYC flow powered by HyperVerge. The user is redirected to a browser session to complete the KYC process."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Invocation Flow"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "The Partner’s frontend (e.g., Flipkart loan application interface) triggers an API call to Hero FinCorp’s Middleware."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "The Middleware acts as a central backend system responsible for coordinating with all external services."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Upon invocation, the Middleware calls HyperVerge’s Link Generation API to generate a unique KYC link for the user."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "The generated link is returned from HyperVerge to the Middleware, which then passes it back to the Partner."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "The Partner redirects the user to the browser, where the HyperVerge-hosted KYC flow begins."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Drop-off Handling"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Since CPR (Cross Platform Resume) is not enabled, users who drop off mid-journey will be required to restart the KYC process from the beginning."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Workflow Completion and Data Flow"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Upon completion of the KYC journey, HyperVerge sends a webhook to Hero FinCorp’s Middleware indicating the final status."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "The Middleware then calls HyperVerge’s Logs API to fetch the complete workflow data, including user details and verification results."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Once data is fetched, the Middleware sends the aggregated results as a webhook to the respective Partner system (e.g., Flipkart)."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "The Partner consumes this webhook and updates their system to reflect the KYC outcome, which is used for loan approval or rejection."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Data Storage"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "All KYC-related data is stored at the Partner’s end."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "HyperVerge only retains data temporarily as per compliance and retention policies."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Transaction ID Logic"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Each KYC journey is associated with a unique Transaction ID generated per user."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "For retries, the same user’s ID is appended with an incremental counter to distinguish between multiple attempts."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Permissions (Browser-based)"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "The link-based journey requests necessary permissions directly from the browser, such as camera and microphone access, to facilitate image capture and liveness checks."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "End States of the Journey"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "The KYC workflow can end in one of the following states:"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Auto-Approved: User successfully completes KYC and verification passes."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Auto-Declined: KYC verification fails due to mismatch or invalid data."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "User Cancelled: The user exits or cancels the journey before completion."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Error: A technical or system error occurred during the process."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Started: The journey has been initiated but not completed."
+                        }
+                    ],
+                    "subsections": []
+                }
+            ]
+        },
+        {
+            "heading": "Technical specification",
+            "level": 1,
+            "content": [
+                {
+                    "type": "paragraph",
+                    "text": "Platform: Hyperverge LinkKYC will be integrated in Partner’s Mobile Application."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "SDK Inputs"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "The SDK accepts the following input parameters during invocation:"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "name – The full name of the user as captured from the Partner’s application."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "panNo – The user’s PAN number. If PAN is not available, this field can be passed as “NA”."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "applicationId – A unique identifier assigned by Hero FinCorp for the specific loan application."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "These inputs are used to initialize the workflow and generate a unique link for the user to complete the KYC journey."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Additional SDK Inputs (Configuration Parameters)"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "In addition to the core input parameters, the following configurations must be passed during the SDK initialization or workflow invocation:"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "User Identifier (Transaction ID) – A unique transaction identifier generated as a hash of the user’s PAN number."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "UUID – A unique identifier used to resume the workflow if re-attempted within the same session."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "AppID and AppKey – Credentials provided by HyperVerge for authentication and authorization of API requests."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Workflow ID – The unique identifier of the KYC workflow to be executed for the Hero FinCorp integration."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "These configuration parameters ensure secure, traceable, and consistent workflow execution across all user sessions."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Output Fields (Results API Response)"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Once the user completes the KYC journey, HyperVerge returns a structured response to Hero FinCorp’s middleware via webhook. The middleware subsequently retrieves the full data using HyperVerge’s Logs API. The response contains the following key fields:"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "status and statusCode – Indicate the success or failure of the API call."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "metadata – Includes request and transaction identifiers used for traceability."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "result.workflowDetails – Specifies the workflow ID and version executed."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "applicationStatus – Represents the end-state of the journey (e.g., auto_approved, auto_declined, user_cancelled, error, or started)."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "userDetails – Contains detailed KYC data captured and verified during the workflow, including:"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "POI (Proof of Identity) and POA (Proof of Address) details such as document type, number, full name, address fields, and document images."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Matching parameters including POA–POI name match flags and confidence scores."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Face match and liveness verification results."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "GeoIP data (country, city, latitude, longitude, and IP address)."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "PAN–Aadhaar linkage and data validation flags."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "Additional metadata such as date of birth, gender, and father’s name."
+                },
+                {
+                    "type": "paragraph",
+                    "text": "flagsFound – Represents any risk or validation flags triggered during verification."
+                }
+            ],
+            "subsections": []
+        },
+        {
+            "heading": "Scope",
+            "level": 1,
+            "content": [],
+            "subsections": [
+                {
+                    "heading": "In-Scope",
+                    "level": 3,
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "text": "Scope covers the exact details that are described in the workflow diagram for the modules powered on the HyperVerge’s SDK."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Integration support while client is Integrating the product"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "For integrating the SDK on the front end application where the end user performs KYC (Link KYC)"
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Integrating webhooks, outputs API and logs API (if applicable) to receive data on backend"
+                        }
+                    ],
+                    "subsections": []
+                },
+                {
+                    "heading": "Out of Scope",
+                    "level": 3,
+                    "content": [
+                        {
+                            "type": "paragraph",
+                            "text": "All journeys other than Flipkart Partner Journey are out of the scope."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Integrations on all mobile applications (android & iOS) for all journeys are out of scope."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Details not explicitly included in the workflow diagram and BRD are out of scope, regardless of their seeming significance or implicit nature."
+                        },
+                        {
+                            "type": "paragraph",
+                            "text": "Integration support for applications not mentioned in scope."
+                        }
+                    ],
+                    "subsections": []
+                }
+            ]
+        }
+    ],
+    "Comments": [
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Solution Design Link"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "For reference - https://miro.com/app/board/uXjVI3aFlEA=/?share_link_id=884344059116"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Proposed System Architecture Description:1. WebSDK, Mobile SDK, Link KYC2. How does invocation happen3. How is dropoffs handled?4. How is Workflow Data Fetched?5. How is data stored?6. TransactionID Logic?7. Permissions Required (Mobile, WebSDK)8. Tasks Performed by Operations Teams9. Manual Review Case Management (If Any)10. Encryption (if used)"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Are these HyperVerge specific?"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Business Process consists of 1. Current Process (If exists one)2. Transformed Process (Post HV Integration)"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Consists of Two Aspects1. Regulatory Context / Business Need[regulator / guideline] → SEBI, RBI, IRDAI, etc.[financial activity] → transacting on an AMC platform, availing loan products, purchasing insurance, etc.[Client Name] → AMC, NBFC, or Bank name[reasons] → data mismatch, expired documents, regulation updates, etc.2. HyperVerge’s Role / Solution Overview (What will HV do)[Client Name] → organization name[digital assets] → web, mobile app, partner integrations, etc."
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Technical Specification involves1. SDK Inputs (With all Possible Values)2. Additional SDK inputs to be passed in the config instance3. Fields to be shared in Outputs/Results API"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Should be tabular form -> Requirement, field name, Accepted Values"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "For Module Deals, Do we need Leads?"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Solution lead would be required"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Partners"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Partners"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "Define High Intent User's if there are more than one modules"
+        },
+        {
+            "author": "Chanakya Bhardwaj Mudunuru",
+            "text": "User Persona Contains -SectionPurpose (1-line Description)1. Context / Ecosystem OverviewExplains where the user interacts — i.e., client and partner platforms involved, and the product/service offered.2. Trigger / Entry PointDescribes how the user begins the journey — what action starts the onboarding or KYC process.3. User ProfileDefines who the users are — their segment, geography, and digital behavior.4. User ChallengesHighlights common pain points users face during onboarding or KYC.5. Solution FitSummarizes how HyperVerge’s solution addresses those challenges and ensures compliance."
+        }
+    ]
+}
